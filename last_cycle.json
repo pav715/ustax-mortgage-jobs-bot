@@ -1,6 +1,6 @@
 {
-  "scraped": 249,
-  "india": 249,
+  "scraped": 248,
+  "india": 248,
   "matched": 0,
   "new": 0,
   "sent": 0,
@@ -8,5 +8,5 @@
   "fresh_today": 0,
   "telegram_ok": true,
   "telegram_detail": "getMe=200 getChat=200 {\"ok\":true,\"result\":{\"id\":-1003958916338,\"title\":\"US - Mortgage -Jobs\",\"username",
-  "at": "2026-12-03T11:26:58.070124"
+  "at": "2026-12-04T09:12:55.057566"
 }
