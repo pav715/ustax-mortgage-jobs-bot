@@ -1,12 +1,12 @@
 {
-  "scraped": 58,
-  "india": 58,
+  "scraped": 249,
+  "india": 249,
   "matched": 0,
   "new": 0,
   "sent": 0,
   "seen_total": 467,
   "fresh_today": 0,
-  "telegram_ok": false,
-  "telegram_detail": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "at": "2026-12-23T01:28:15.558830"
+  "telegram_ok": true,
+  "telegram_detail": "getMe=200 getChat=200 {\"ok\":true,\"result\":{\"id\":-1003958916338,\"title\":\"US - Mortgage -Jobs\",\"username",
+  "at": "2026-12-23T09:57:36.162240"
 }
